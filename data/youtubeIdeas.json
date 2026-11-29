@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T02:02:23.858334+00:00",
+  "generated_at": "2026-11-29T21:43:16.372943+00:00",
   "ideas": [
     {
       "id": "92190299-d4db-4aa7-a1d9-2a515bdd06a1",
@@ -59,8 +59,12 @@
       "video_id": "S2ILxoJ5Ue4",
       "note": "",
       "target": "longform",
-      "status": "pending",
-      "added_date": "2026-11-07"
+      "status": "used",
+      "added_date": "2026-11-07",
+      "source_title": "14 Things Flight Attendants Secretly LOVE That You Do",
+      "source_channel": "FlySmarter",
+      "used_date": "2026-11-29",
+      "used_in": "longform"
     },
     {
       "id": "aa2c8b92-404a-4f7a-bd5e-7635132f7b07",
