@@ -1,12 +1,48 @@
 {
-  "generated_at": "2026-11-29T21:43:16.372648+00:00",
-  "total": 146,
+  "generated_at": "2026-12-01T04:21:28.518869+00:00",
+  "total": 150,
   "status_counts": {
     "In Progress": 4,
-    "Todo": 141,
+    "Todo": 145,
     "Done": 1
   },
   "programs": [
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhNSgyI",
+      "name": "AwardWallet",
+      "topic": "Strategic airline booking and loyalty hacks for upgrades",
+      "commission_note": "Excellent fit for tracking loyalty accounts and credit card points.",
+      "status": "Todo",
+      "signup_url": "https://awardwallet.com/en/affiliate",
+      "date_added": "2026-12-01T04:21:19Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhNSgtI",
+      "name": "Points.com",
+      "topic": "Strategic airline booking and loyalty hacks for upgrades",
+      "commission_note": "Directly relevant to loyalty program management and points/miles optimization.",
+      "status": "Todo",
+      "signup_url": "https://www.points.com/partners",
+      "date_added": "2026-12-01T04:21:11Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhNSgoI",
+      "name": "StatusMatch.com",
+      "topic": "Airline Status Hijack",
+      "commission_note": "High relevance for status hunters; pays per successful status match conversion.",
+      "status": "Todo",
+      "signup_url": "https://statusmatch.com/partners/",
+      "date_added": "2026-12-01T04:21:04Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhNSgjQ",
+      "name": "ExpertFlyer",
+      "topic": "Airline Seat Upgrade Loophole",
+      "commission_note": "Recurring commission on subscription plans; high relevance for users tracking upgrade availability.",
+      "status": "Todo",
+      "signup_url": "https://www.expertflyer.com/affiliate-program",
+      "date_added": "2026-12-01T04:20:57Z"
+    },
     {
       "item_id": "PVTI_lAHODNT1Rs4BfCrRzhLT4-0",
       "name": "Revolut",
