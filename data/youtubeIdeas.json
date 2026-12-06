@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:40:48.799151+00:00",
+  "generated_at": "2026-12-06T13:47:42.655385+00:00",
   "ideas": [
     {
       "id": "92190299-d4db-4aa7-a1d9-2a515bdd06a1",
@@ -72,8 +72,12 @@
       "video_id": "tN0npr4--uE",
       "note": "",
       "target": "longform",
-      "status": "pending",
-      "added_date": "2026-11-07"
+      "status": "used",
+      "added_date": "2026-11-07",
+      "source_title": "Flight Attendants Wish Seniors Knew These 10 Boarding Secrets",
+      "source_channel": "Senior Flight Tips",
+      "used_date": "2026-12-06",
+      "used_in": "longform"
     },
     {
       "id": "f8350675-8876-4389-ae8e-8e80ed13035d",
