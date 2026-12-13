@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:37:51.481993+00:00",
+  "generated_at": "2026-12-13T19:22:40.347175+00:00",
   "ideas": [
     {
       "id": "92190299-d4db-4aa7-a1d9-2a515bdd06a1",
@@ -85,8 +85,12 @@
       "video_id": "yMdcuZi-Z-k",
       "note": "",
       "target": "longform",
-      "status": "pending",
-      "added_date": "2026-11-07"
+      "status": "used",
+      "added_date": "2026-11-07",
+      "source_title": "Flight Attendants Reveal Hacks Airlines Don’t Want You to Know | Travel Unfiltered",
+      "source_channel": "Travel + Leisure",
+      "used_date": "2026-12-13",
+      "used_in": "longform"
     },
     {
       "id": "078b8f45-831d-4081-bd70-15550d1b024e",
