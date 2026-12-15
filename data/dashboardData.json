@@ -1,12 +1,66 @@
 {
-  "generated_at": "2026-12-13T19:22:40.346875+00:00",
-  "total": 150,
+  "generated_at": "2026-12-15T11:04:42.092962+00:00",
+  "total": 156,
   "status_counts": {
     "In Progress": 4,
-    "Todo": 145,
+    "Todo": 151,
     "Done": 1
   },
   "programs": [
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhRqznQ",
+      "name": "Viator Travel Agent/Affiliate Program",
+      "topic": "Mexico City Street Food Rules",
+      "commission_note": "Earn commissions on food tours and culinary experiences.",
+      "status": "Todo",
+      "signup_url": "https://www.viator.com/affiliate",
+      "date_added": "2026-12-15T11:04:36Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhRqzi0",
+      "name": "Omio Affiliate Program",
+      "topic": "International Train Travel Strategy",
+      "commission_note": "Commission on bus, train, and flight bookings across Europe and beyond.",
+      "status": "Todo",
+      "signup_url": "https://www.omio.com/affiliate",
+      "date_added": "2026-12-15T11:04:32Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhRqzec",
+      "name": "Amazon Associates",
+      "topic": "Hotel Room Security and Privacy Secrets",
+      "commission_note": "Standard commission for recommending travel security gadgets like door locks and cameras.",
+      "status": "Todo",
+      "signup_url": "https://affiliate-program.amazon.com/",
+      "date_added": "2026-12-15T11:04:28Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhRqzas",
+      "name": "Rail Europe Affiliate Program",
+      "topic": "European Night Train Strategy",
+      "commission_note": "Commission on train tickets and rail passes across Europe.",
+      "status": "Todo",
+      "signup_url": "https://www.raileurope.com/en/affiliate",
+      "date_added": "2026-12-15T11:04:25Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhRqzRI",
+      "name": "GetYourGuide Partner Program",
+      "topic": "3-Day Tokyo Itinerary",
+      "commission_note": "Competitive commission on thousands of tours and experiences.",
+      "status": "Todo",
+      "signup_url": "https://www.getyourguide.com/partner/get-started",
+      "date_added": "2026-12-15T11:04:20Z"
+    },
+    {
+      "item_id": "PVTI_lAHODNT1Rs4BfCrRzhRqzKk",
+      "name": "Klook Affiliate Program",
+      "topic": "3-Day Tokyo Itinerary",
+      "commission_note": "Earn up to 5% commission on activities and transport passes.",
+      "status": "Todo",
+      "signup_url": "https://www.klook.com/en-US/affiliate/",
+      "date_added": "2026-12-15T11:04:17Z"
+    },
     {
       "item_id": "PVTI_lAHODNT1Rs4BfCrRzhNSgyI",
       "name": "AwardWallet",
